@@ -49,7 +49,7 @@
 
 ### ✨ Daily Quote
 > <!--START_QUOTE-->
-> "The present is theirs; the future, for which I really worked, is mine." – Nikola Tesla
+> "Focus on progress, not perfection." – Unknown
 > <!--END_QUOTE-->
 
 ---
