@@ -49,7 +49,7 @@
 
 ### ✨ Daily Quote
 > <!--START_QUOTE-->
-> "Be kind, for everyone you meet is fighting a hard battle." – Plato
+> "The more I read, the more I acquire, the more certain I am that I know nothing." – Voltaire
 > <!--END_QUOTE-->
 
 ---
