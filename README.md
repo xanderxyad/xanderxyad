@@ -49,7 +49,7 @@
 
 ### ✨ Daily Quote
 > <!--START_QUOTE-->
-> "The more I read, the more I acquire, the more certain I am that I know nothing." – Voltaire
+> "Quiet minds create loud impacts." – Unknown
 > <!--END_QUOTE-->
 
 ---
